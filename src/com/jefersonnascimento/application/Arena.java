@@ -37,7 +37,7 @@ public class Arena {
             case 1: return new Guerreiro("Guerreiro");
             case 2: return new Mago("Mago");
             case 3: return new Arqueiro("Arqueiro");
-            default: return new Guerreiro("Guerreiro"); // padrão seguro
+            default: return new Guerreiro("Guerreiro");
         }
          }
 }
